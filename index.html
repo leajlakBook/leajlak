@@ -1,37 +1,483 @@
+
 <!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>لأجلك 2 | Christmas 2026</title>
 
-<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>لأجلك 2 | Christmas 2026</title><style>
-*{box-sizing:border-box}body{margin:0;color:#fff4e4;background:#221008 url('background.jpg') center/cover fixed;font-family:Tahoma,Arial,sans-serif;min-height:100svh;display:flex;flex-direction:column}header{text-align:center;padding:18px 20px 12px}header img{width:clamp(140px,19vw,225px);height:145px;object-fit:contain}main{width:min(1060px,92%);margin:12px auto 40px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(25px,5vw,65px);align-items:center}.poster{display:block;width:100%;height:auto;border:2px solid #d9b88c;border-radius:22px;box-shadow:0 12px 36px #0005}.details{text-align:center}.ornament,.divider{display:flex;align-items:center;justify-content:center;gap:16px;color:#e8c9a0}.ornament:before,.ornament:after,.divider:before,.divider:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,transparent,#c6a17b)}.ornament:after,.divider:after{transform:scaleX(-1)}.ornament img{width:110px;height:82px;object-fit:contain}h1{font-size:clamp(30px,4vw,48px);margin:10px 0 22px;color:#f6dfbd}h1:after{content:'';display:block;width:65%;height:3px;background:#a51b25;margin:12px auto;border-radius:50%}.event{display:grid;gap:15px;font-size:clamp(17px,2vw,23px);margin:24px auto}.event div{display:flex;align-items:center;justify-content:center;gap:12px}.event svg{width:24px;height:24px;stroke:#e5c49b;fill:none;stroke-width:1.8;flex:none}.divider{font-size:28px;margin:20px 0 8px}.remaining{font-size:22px;margin:10px 0 18px}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.unit{border:1px solid #c7a27e;border-radius:12px;background:#28160d88;padding:12px 3px}.unit b{display:block;font-size:clamp(25px,3.4vw,39px);font-variant-numeric:tabular-nums;color:#f6dfbd}.unit span{font-size:15px}.book{display:flex;align-items:center;justify-content:center;gap:12px;margin:26px 0 14px;padding:17px 10px;background:#86131e;border:1px solid #e4c19a;border-radius:40px;color:white;text-decoration:none;font-size:clamp(20px,2.6vw,30px);font-weight:bold;transition:background .2s,transform .2s}.book:hover{background:#a21d2b;transform:translateY(-2px)}.book svg{width:31px;height:31px;fill:none;stroke:currentColor;stroke-width:1.7}.note{font-size:15px;color:#f2e6d8}footer{text-align:center;color:#e8c9a0;border-block:1px solid #b88c6355;padding:15px;margin:auto auto 24px;width:min(900px,90%);font-size:17px}.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}.flake{position:absolute;top:-20px;color:#fff;opacity:.45;animation:fall linear infinite}@keyframes fall{to{transform:translate(35px,105vh)}}@media(max-width:700px){header img{height:110px}main{grid-template-columns:1fr;max-width:480px;gap:26px;margin-top:4px}.poster{max-width:380px;margin:auto}.details{padding:0 4px}.ornament img{height:65px}.event{gap:12px}footer{font-size:14px}}@media(prefers-reduced-motion:reduce){.snow{display:none}.book{transition:none}}
+<style>
+*{box-sizing:border-box}
 
-html{scroll-behavior:smooth}header nav{display:flex;align-items:center;justify-content:center;gap:clamp(16px,7vw,100px);direction:rtl}header .navlink{color:#f6dfbd;text-decoration:none;font-size:clamp(15px,2vw,21px);font-weight:bold;padding:12px 2px;border-bottom:2px solid transparent;white-space:nowrap}header .navlink.active,header .navlink:hover{border-color:#c6a17b}header .navlink:focus-visible{outline:2px solid #f6dfbd;outline-offset:4px}#about{scroll-margin-top:20px}@media(max-width:700px){header nav{gap:12px}header nav img{width:clamp(85px,28vw,140px);height:100px}header .navlink{font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+margin:0;
+color:#fff4e4;
+background:linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,.28)),url('background.jpg') center/cover fixed;
+font-family:Tahoma,Arial,sans-serif;
+min-height:100svh;
+display:flex;
+flex-direction:column
+}
+
+
+/* حدود سوداء أوضح للعناوين */
+h1, h2, h3, p, a, span, .details, .timer {
+    font-weight: 800;
+    -webkit-text-stroke: 0px #000;
+}
+
+header{text-align:center;padding:18px 20px 12px}
+header img{width:clamp(140px,19vw,225px);height:145px;object-fit:contain}
+
+main{
+width:min(1060px,92%);
+margin:12px auto 40px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:clamp(25px,5vw,65px);
+align-items:center
+}
+
+.poster{
+display:block;
+margin:30px 0px 0px 0px;
+width:100%;
+height:auto;
+border:2px solid #d9b88c;
+border-radius:22px;
+box-shadow:0 12px 36px #0005
+}
+
+.details{text-align:center}
+
+.ornament,.divider{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:16px;
+color:#e8c9a0
+}
+
+.ornament:before,.ornament:after,.divider:before,.divider:after{
+content:'';
+height:1px;
+flex:1;
+background:linear-gradient(90deg,transparent,#c6a17b)
+}
+
+.ornament:after,.divider:after{transform:scaleX(-1)}
+.ornament img{width:110px;height:82px;object-fit:contain}
+
+h1{
+font-size:clamp(30px,4vw,48px);
+margin:10px 0 22px;
+color:#f6dfbd
+}
+
+h1:after{
+content:'';
+display:block;
+width:65%;
+height:3px;
+background:#a51b25;
+margin:12px auto;
+border-radius:50%
+}
+
+.event{
+display:grid;
+gap:15px;
+font-size:clamp(17px,2vw,23px);
+margin:24px auto
+}
+
+.event div{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px
+}
+
+.event svg{
+width:24px;
+height:24px;
+stroke:#e5c49b;
+fill:none;
+stroke-width:1.8;
+flex:none
+}
+
+.divider{font-size:28px;margin:20px 0 8px}
+.remaining{font-size:22px;margin:10px 0 18px}
+
+.timer{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px
+}
+
+.unit{
+border:1px solid #c7a27e;
+border-radius:12px;
+background:#28160d88;
+padding:12px 3px
+}
+
+.unit b{
+display:block;
+font-size:clamp(25px,3.4vw,39px);
+font-variant-numeric:tabular-nums;
+color:#f6dfbd
+}
+
+.unit span{font-size:15px}
+
+/* General buttons */
+.book{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+margin:26px 0 14px;
+padding:17px 10px;
+border:1px solid #d9bd91;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-size:clamp(20px,2.6vw,30px);
+font-weight:bold;
+transition:background .2s,transform .2s;
+box-shadow:0 5px 18px #0004
+}
+
+/* WhatsApp - Christmas dark green */
+.book.whatsapp{
+background:#176B3A;
+border-color:#d9bd91
+}
+
+.book.whatsapp:hover{
+background:#21834B;
+transform:translateY(-2px)
+}
+
+/* Facebook - elegant blue */
+.book.facebook{
+background:#245B91;
+border-color:#d9bd91
+}
+
+.book.facebook:hover{
+background:#3174AD;
+transform:translateY(-2px)
+}
+
+.book svg{
+width:31px;
+height:31px;
+fill:none;
+stroke:currentColor;
+stroke-width:1.7
+}
+
+.note{font-size:15px;color:#f2e6d8}
+
+footer{
+text-align:center;
+color:#e8c9a0;
+border-block:1px solid #b88c6355;
+padding:15px;
+margin:auto auto 24px;
+width:min(900px,90%);
+font-size:17px
+}
+
+.snow{
+position:fixed;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+z-index:5
+}
+
+.flake{
+position:absolute;
+top:-20px;
+color:#fff;
+opacity:.45;
+animation:fall linear infinite
+}
+
+@keyframes fall{
+to{transform:translate(35px,105vh)}
+}
+
+html{scroll-behavior:smooth}
+
+header nav{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:clamp(16px,7vw,100px);
+direction:rtl
+}
+
+header .navlink{
+color:#f6dfbd;
+text-decoration:none;
+font-size:clamp(15px,2vw,21px);
+font-weight:bold;
+padding:12px 2px;
+border-bottom:2px solid transparent;
+white-space:nowrap
+}
+
+header .navlink.active,header .navlink:hover{border-color:#c6a17b}
+
+header .navlink:focus-visible{
+outline:2px solid #f6dfbd;
+outline-offset:4px
+}
+
+#about{scroll-margin-top:20px}
+
 /* Full-width frosted glass header */
 header{
-    width:100%;
-    border-radius:0;
-    background:rgba(25,10,5,.82);
-    -webkit-backdrop-filter:blur(28px) saturate(115%);
-    backdrop-filter:blur(28px) saturate(115%);
-    border-bottom:1px solid rgba(232,201,160,.25);
-    box-shadow:0 8px 30px #0005;
-    padding:8px 20px;
-    position:relative;
-    z-index:6;
-}header nav{max-width:1060px;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(12px,5vw,65px);justify-items:center}header nav img{height:120px;width:clamp(120px,16vw,195px)}main{margin-top:24px}@media(max-width:700px){header{padding:6px 12px}header nav{gap:8px}header nav img{height:85px;width:clamp(80px,25vw,125px)}main{margin-top:18px}}
-</style></head><body><header id="home"><nav aria-label="القائمة الرئيسية"><a aria-current="page" class="navlink active" href="index.html">الرئيسية</a><img alt="لوجو لأجلك" src="WhatsApp Image 2026-12-06 at 8.28.46 PM.jpeg"/><a class="navlink" href="about.html">عن الحفلة</a></nav></header><main><img alt="بوستر حفلة لأجلك 2" class="poster" src="932287437_122137478612735287_8320826468670792944_n.jpg"/><section class="details" id="about"><div class="ornament"><img alt="" src="bells.png"/></div><h1>حفلة لأجلك 2</h1><div class="event"><div><svg viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M7 2v6m10-6v6M3 11h18"></path></svg>الخميس 24 ديسمبر 2026</div><div><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 6v6h5"></path></svg>الساعة 5:00 مساءً</div><div><svg viewbox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span dir="ltr">The Attic Theatre</span></div></div><div class="divider">❄</div><p class="remaining" id="remaining">الوقت المتبقي على العرض</p><div class="timer" dir="rtl">
-  <div class="unit"><b id="seconds">00</b><span>ثانية</span></div>
-  <div class="unit"><b id="minutes">00</b><span>دقيقة</span></div>
-  <div class="unit"><b id="hours">00</b><span>ساعة</span></div>
-  <div class="unit"><b id="days">00</b><span>يوم</span></div>
-</div></div><a class="book" href="https://wa.me/201274263291?text=مرحبا%20عايز%20أعرف%20تفاصيل%20حجز%20حفلة%20لأجلك%202" rel="noopener noreferrer" target="_blank">للحجز والتفاصيل<svg viewbox="0 0 24 24"><path d="M4 17l-1 4 4-1a9 9 0 1 0-3-3Z"></path><path d="M8 7c-3 3 5 11 8 8l1-2-3-2-1 2-3-3 1-1-2-3Z"></path></svg></a><div class="note">تواصل معنا مباشرة عبر واتساب</div></section></main><footer>❄   لأجلك 2 · Christmas 2026   ❄</footer><div aria-hidden="true" class="snow"></div><script>
-// Image paths: change these four values only. Relative paths are recommended.
+width:100%;
+border-radius:0;
+background:rgba(25,10,5,.82);
+-webkit-backdrop-filter:blur(28px) saturate(115%);
+backdrop-filter:blur(28px) saturate(115%);
+border-bottom:1px solid rgba(232,201,160,.25);
+box-shadow:0 8px 30px #0005;
+padding:8px 20px;
+position:relative;
+z-index:6
+}
+
+header nav{
+max-width:1060px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr auto 1fr;
+gap:clamp(12px,5vw,65px);
+justify-items:center
+}
+
+header nav img{
+height:120px;
+width:clamp(120px,16vw,195px)
+}
+
+@media(max-width:700px){
+header img{height:110px}
+
+main{
+grid-template-columns:1fr;
+max-width:480px;
+gap:26px;
+margin-top:18px
+}
+
+.poster{
+max-width:380px;
+margin:auto
+}
+
+.details{padding:0 4px}
+.ornament img{height:65px}
+.event{gap:12px}
+
+footer{font-size:14px}
+
+header{padding:6px 12px}
+header nav{gap:8px}
+header nav img{
+height:85px;
+width:clamp(80px,25vw,125px)
+}
+
+header .navlink{font-size:14px}
+}
+
+@media(prefers-reduced-motion:reduce){
+.snow{display:none}
+.book{transition:none}
+html{scroll-behavior:auto}
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+<nav aria-label="القائمة الرئيسية">
+<a aria-current="page" class="navlink active" href="index.html">الرئيسية</a>
+<img alt="لوجو لأجلك" src="WhatsApp Image 2026-12-06 at 8.28.46 PM.jpeg"/>
+<a class="navlink" href="about.html">عن الحفلة</a>
+</nav>
+</header>
+
+<main>
+
+<img
+alt="بوستر حفلة لأجلك 2"
+class="poster"
+src="932287437_122137478612735287_8320826468670792944_n.jpg"
+/>
+
+<section class="details" id="about">
+
+<div class="ornament">
+<img alt="" src="bells.png"/>
+</div>
+
+<h1>حفلة لأجلك 2</h1>
+
+<div class="event">
+
+<div>
+<svg viewBox="0 0 24 24">
+<rect height="16" rx="2" width="18" x="3" y="5"></rect>
+<path d="M7 2v6m10-6v6M3 11h18"></path>
+</svg>
+الخميس 24 ديسمبر 2026
+</div>
+
+<div>
+<svg viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M12 6v6h5"></path>
+</svg>
+الساعة 5:00 مساءً
+</div>
+
+<div style="display:flex;align-items:flex-start;justify-content:center;gap:5px">
+<svg viewBox="0 0 24 24">
+<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+<circle cx="12" cy="10" r="2.5"></circle>
+</svg>
+<span>مسرح العلية _ كنيسة العذراء مريم ويوسف النجار</span>
+</div>
+
+</div>
+
+<div class="divider">❄</div>
+
+<p class="remaining" id="remaining">الوقت المتبقي على العرض</p>
+
+<div class="timer" dir="rtl">
+
+<div class="unit">
+<b id="seconds">00</b>
+<span>ثانية</span>
+</div>
+
+<div class="unit">
+<b id="minutes">00</b>
+<span>دقيقة</span>
+</div>
+
+<div class="unit">
+<b id="hours">00</b>
+<span>ساعة</span>
+</div>
+
+<div class="unit">
+<b id="days">00</b>
+<span>يوم</span>
+</div>
+
+</div>
+
+<a
+class="book whatsapp"
+href="https://wa.me/201274263291?text=مرحبا%20عايز%20أعرف%20تفاصيل%20حجز%20حفلة%20لأجلك%202"
+rel="noopener noreferrer"
+target="_blank"
+>
+للحجز والتفاصيل
+
+<svg viewBox="0 0 24 24">
+<path d="M4 17l-1 4 4-1a9 9 0 1 0-3-3Z"></path>
+<path d="M8 7c-3 3 5 11 8 8l1-2-3-2-1 2-3-3 1-1-2-3Z"></path>
+</svg>
+</a>
+
+<a
+class="book facebook"
+href="https://www.facebook.com/profile.php?id=61572058611829"
+rel="noopener noreferrer"
+target="_blank"
+>
+صفحتنا على فيسبوك
+
+<svg viewBox="0 0 24 24">
+<path d="M15 3h-3a5 5 0 0 0-5 5v3H4v4h3v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1h3z"/>
+</svg>
+</a>
+
+</section>
+</main>
+
+<footer>❄   لأجلك 2 · Christmas 2026   ❄</footer>
+
+<div aria-hidden="true" class="snow"></div>
+
+<script>
+// Image paths
 const images = {
- logo: "logo.png",
- poster: "poster.png",
- background: "background.png",
- bells: "bells.png"
+logo: "logo.png",
+poster: "poster.png",
+background: "background.png",
+bells: "bells.png"
 };
+
 document.querySelector('header img').src = images.logo;
 document.querySelector('.poster').src = images.poster;
 document.querySelector('.ornament img').src = images.bells;
-document.body.style.backgroundImage = `url("${images.background}")`;
-</script><script>const target=Date.parse('2026-12-24T17:00:00+02:00');function tick(){let t=Math.max(0,Math.floor((target-Date.now())/1000));let values=[Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(values[i]).padStart(2,'0'));if(!t)document.getElementById('remaining').textContent='حان موعد العرض';}tick();setInterval(tick,1000);for(let i=0;i<18;i++){let s=document.createElement('span');s.className='flake';s.textContent='❄';s.style.left=Math.random()*100+'%';s.style.fontSize=6+Math.random()*8+'px';s.style.animationDuration=12+Math.random()*12+'s';s.style.animationDelay=-Math.random()*24+'s';document.querySelector('.snow').append(s);}</script></body></html>
+
+document.body.style.backgroundImage =
+`linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,.28)),url("${images.background}")`;
+</script>
+
+<script>
+const target=Date.parse('2026-12-24T17:00:00+02:00');
+
+function tick(){
+let t=Math.max(0,Math.floor((target-Date.now())/1000));
+
+let values=[
+Math.floor(t/86400),
+Math.floor(t/3600)%24,
+Math.floor(t/60)%60,
+t%60
+];
+
+['days','hours','minutes','seconds'].forEach((id,i)=>{
+document.getElementById(id).textContent=
+String(values[i]).padStart(2,'0');
+});
+
+if(!t){
+document.getElementById('remaining').textContent='حان موعد العرض';
+}
+}
+
+tick();
+setInterval(tick,1000);
+
+for(let i=0;i<18;i++){
+let s=document.createElement('span');
+s.className='flake';
+s.textContent='❄';
+s.style.left=Math.random()*100+'%';
+s.style.fontSize=6+Math.random()*8+'px';
+s.style.animationDuration=12+Math.random()*12+'s';
+s.style.animationDelay=-Math.random()*24+'s';
+document.querySelector('.snow').append(s);
+}
+</script>
+
+</body>
+</html>
